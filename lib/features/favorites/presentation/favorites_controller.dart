@@ -27,9 +27,9 @@ class FavoritesController extends StateNotifier<FavoritesState> {
 
   Future<void> load() async {
     final FavoritesRepository favorites =
-        ref.read(favoritesRepositoryProvider);
+        _ref.read(favoritesRepositoryProvider);
     final List<String> ids = await favorites.getFavoriteIds();
-    final List<Hymn> hymns = await ref.read(hymnRepositoryProvider).getHomeFeed();
+    final List<Hymn> hymns = await _ref.read(hymnRepositoryProvider).getHomeFeed();
     final Set<String> idSet = Set<String>.from(ids);
     state = FavoritesState(
       favoriteIds: ids,
@@ -39,7 +39,7 @@ class FavoritesController extends StateNotifier<FavoritesState> {
   }
 
   Future<void> toggle(String hymnId) async {
-    await ref.read(favoritesRepositoryProvider).toggle(hymnId);
+    await _ref.read(favoritesRepositoryProvider).toggle(hymnId);
     await load();
   }
 }

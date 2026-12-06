@@ -9,7 +9,7 @@ import '../error/app_exception.dart';
 /// The QITHARA ADMIN PANEL backend issues short-lived bearer tokens for
 /// admin operations only. Regular read access is public per the API contract
 /// (docs/API.md). Tokens are injected here by [authTokenProvider] when set.
-final Provider<StateController<String?>> authTokenProvider =
+final StateProvider<String?> authTokenProvider =
     StateProvider<String?>((ref) => null);
 
 final Provider<Dio> dioProvider = Provider<Dio>((ref) {
@@ -55,6 +55,7 @@ AppException mapDioError(Object error) {
         return const NetworkException('Request cancelled.');
       case DioExceptionType.badCertificate:
       case DioExceptionType.unknown:
+      default:
         return NetworkException(error);
     }
   }

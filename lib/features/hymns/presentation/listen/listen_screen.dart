@@ -45,7 +45,7 @@ class _ListenScreenState extends ConsumerState<ListenScreen> {
         ref.read(hymnDetailControllerProvider(widget.hymnId));
     final Hymn? hymn = detail.hymn;
     if (hymn == null) {
-      await ref.read(hymnDetailControllerProvider(widget.hymnId)).load();
+      await ref.read(hymnDetailControllerProvider(widget.hymnId).notifier).load();
       return _setupRetry(0);
     }
     final List<MediaAsset> audio = hymn.audioAssets;

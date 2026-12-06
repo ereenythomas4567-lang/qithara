@@ -141,12 +141,12 @@ class DownloadManager {
     _cancelTokens[asset.id] = token;
 
     try {
-      await _dio.download<List<int>>(
+      await _dio.download(
         task.remoteUrl,
         localPath,
         cancelToken: token,
         onReceiveProgress: (int received, int? total) {
-          final DownloadTask t = _tasks[asset.id];
+          final DownloadTask? t = _tasks[asset.id];
           if (t == null) return;
           final DownloadTask updated = t.copyWith(
             progress: total != null && total > 0 ? received / total : 0,

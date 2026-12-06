@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/di/providers.dart';
 import '../../../core/services/history_repository.dart';
+import '../../hymns/data/repositories/hymn_repository_impl.dart';
 import '../../hymns/domain/entities/hymn.dart';
 
 class HomeState {

@@ -19,6 +19,21 @@ class SearchState {
   final bool isSearching;
   final bool searched;
   final String? error;
+
+  SearchState copyWith({
+    List<Hymn>? results,
+    String? query,
+    bool? isSearching,
+    bool? searched,
+    String? error,
+  }) =>
+      SearchState(
+        results: results ?? this.results,
+        query: query ?? this.query,
+        isSearching: isSearching ?? this.isSearching,
+        searched: searched ?? this.searched,
+        error: error,
+      );
 }
 
 /// Search with server pagination when online and Arabic-normalized

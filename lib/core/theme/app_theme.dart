@@ -65,7 +65,7 @@ abstract final class AppTheme {
         ),
         iconTheme: IconThemeData(color: textPrimary),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: card,
         elevation: 0,
         surfaceTintColor: Colors.transparent,

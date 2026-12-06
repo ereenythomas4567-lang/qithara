@@ -32,7 +32,7 @@ class DownloadsScreen extends ConsumerWidget {
                     builder: (BuildContext _) => AlertDialog(
                       content: Text(
                           l10n.isArabic
-                              ? 'حذف جميع الملفات المنزّلة؟'
+                              ? 'حذف جميع الملفات المنز\u0651لة؟'
                               : 'Delete all downloaded files?'),
                       actions: <Widget>[
                         TextButton(
@@ -211,6 +211,6 @@ class _DownloadTile extends StatelessWidget {
                     .remove(task.mediaId),
               ),
       ),
-    ),
+    );
   }
 }

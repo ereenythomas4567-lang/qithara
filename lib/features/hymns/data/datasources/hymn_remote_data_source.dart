@@ -3,6 +3,7 @@ import 'package:dio/dio.dart';
 import '../../../../core/config/app_config.dart';
 import '../../../../core/error/app_exception.dart';
 import '../../../../core/network/api_client.dart';
+import '../../domain/entities/hymn.dart';
 import '../models/hymn_models.dart';
 
 /// Remote data source. One method per documented API endpoint (docs/API.md).

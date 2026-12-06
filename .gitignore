@@ -26,4 +26,4 @@ ios/Runner/GoogleService-Info.plist
 key.properties
 
 # Downloads used during development
-downloads/
+/downloads/

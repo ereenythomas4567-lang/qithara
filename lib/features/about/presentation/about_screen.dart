@@ -6,7 +6,7 @@ import '../../../core/theme/app_colors.dart';
 /// About QITHARA. Team members are intentionally NOT invented — they are
 /// rendered from [team] once the project owner supplies real names/roles.
 class AboutScreen extends StatelessWidget {
-  AboutScreen({super.key});
+  const AboutScreen({super.key});
 
   /// Supplied later by the project owner (spec section 13).
   /// Empty for now: the UI clearly says data is pending, nothing is faked.

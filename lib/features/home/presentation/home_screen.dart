@@ -18,6 +18,7 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final L10n l10n = L10n.of(context);
+    final bool isArabic = l10n.isArabic;
     final AsyncValue<HomeState> state = ref.watch(homeControllerProvider);
     final HomeState? data = state.valueOrNull;
     final int unreadCount =
@@ -143,7 +144,7 @@ class _Header extends StatelessWidget {
               if (unreadCount > 0)
                 Positioned(
                   top: 8,
-                  end: 8,
+                  right: 8,
                   child: Container(
                     padding: const EdgeInsets.all(4),
                     decoration: const BoxDecoration(

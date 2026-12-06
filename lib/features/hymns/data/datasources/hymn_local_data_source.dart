@@ -2,6 +2,7 @@ import 'package:sqflite/sqflite.dart';
 
 import '../../../../core/db/app_database.dart';
 import '../../../../core/utils/text_normalizer.dart';
+import '../../domain/entities/hymn.dart';
 import '../models/hymn_models.dart';
 
 /// SQLite cache. The app serves content from here when offline and

@@ -32,7 +32,7 @@ class HymnDetailScreen extends ConsumerWidget {
             message: l10n.emptySearch,
             action: FilledButton(
               onPressed: () =>
-                  ref.read(hymnDetailControllerProvider(hymnId)).load(),
+                  ref.read(hymnDetailControllerProvider(hymnId).notifier).load(),
               child: Text(l10n.retry),
             ),
           ),

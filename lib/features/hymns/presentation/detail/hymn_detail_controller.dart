@@ -17,6 +17,13 @@ class HymnDetailState {
   final Category? category;
   final bool isLoading;
   final bool notFound;
+
+  HymnDetailState copyWith({bool? isLoading, bool? notFound}) => HymnDetailState(
+        hymn: hymn,
+        category: category,
+        isLoading: isLoading ?? this.isLoading,
+        notFound: notFound ?? this.notFound,
+      );
 }
 
 class HymnDetailController extends StateNotifier<HymnDetailState> {

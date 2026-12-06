@@ -41,7 +41,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
         ref.read(hymnDetailControllerProvider(widget.hymnId));
     Hymn? hymn = detail.hymn;
     if (hymn == null) {
-      await ref.read(hymnDetailControllerProvider(widget.hymnId)).load();
+      await ref.read(hymnDetailControllerProvider(widget.hymnId).notifier).load();
       hymn = ref.read(hymnDetailControllerProvider(widget.hymnId)).hymn;
     }
     final List<MediaAsset> videos = hymn?.videoAssets ?? <MediaAsset>[];
